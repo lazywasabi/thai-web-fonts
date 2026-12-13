@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'Google Sans Thai Loopless';
+  src: url('GoogleSansThaiLoopless[wght]') format('woff2');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
