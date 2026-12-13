@@ -165,7 +165,7 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 ซอร์สโค้ด: https://github.com/googlefonts/googlesans  
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/googlefonts/googlesans/blob/main/OFL.txt)
 
-### [Google Sans Thai Loopless](fonts/GoogleSansThai)
+### [Google Sans Thai Loopless](fonts/GoogleSansThaiLoopless)
 
 ซอร์สโค้ด: https://github.com/googlefonts/googlesans-thai-loopless  
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/google/fonts/blob/main/ofl/googlesansthailoopless/OFL.txt)
