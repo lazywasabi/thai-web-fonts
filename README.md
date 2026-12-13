@@ -158,6 +158,18 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
 สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
 
+### [Google Sans Thai](fonts/GoogleSansThai)
+
+ไทยเฟซ: https://thaifaces.com/specimen/google-sans/  
+เว็บไซต์: https://fonts.google.com/specimen/Google+Sans?preview.script=Thai  
+ซอร์สโค้ด: https://github.com/googlefonts/googlesans  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/googlefonts/googlesans/blob/main/OFL.txt)
+
+### [Google Sans Thai Loopless](fonts/GoogleSansThaiLoopless)
+
+ซอร์สโค้ด: https://github.com/googlefonts/googlesans-thai-loopless  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/google/fonts/blob/main/ofl/googlesansthailoopless/OFL.txt)
+
 ### [IBM Plex Sans Thai](fonts/IBMPlexSansThai)
 
 ตัวอย่างและทดลองพิมพ์: https://thaiwebfonts.pages.dev/fonts/ibm-plex-sans-thai/  
