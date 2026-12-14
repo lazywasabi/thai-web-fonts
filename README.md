@@ -4,7 +4,7 @@
 
 รวมเว็บฟอนต์ภาษาไทย สำหรับใช้งานผ่าน CDN
 
-- ดูข้อมูลและวิธีใช้งาน ตัวอย่างฟอนต์ และ CSS พร้อมใช้ได้บนเว็บไซต์ [**thaiwebfonts.pages.dev**](https://thaiwebfonts.pages.dev)
+- ดูข้อมูลและวิธีใช้งาน ตัวอย่างฟอนต์ และ CSS พร้อมใช้ได้บนเว็บไซต์ [**fonts.wayla.app**](https://fonts.wayla.app)
 - ทุกฟอนต์ใช้งานเชิงพาณิชย์ได้ การใช้งานฟอนต์ต้องไม่ละเมิดสัญญาอนุญาตของแต่ละฟอนต์ ดูสัญญาอนุญาตของทุกฟอนต์ได้ในรายชื่อด้านล่าง
 
 ## การใช้งาน
@@ -44,358 +44,307 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 
 ## รายชื่อฟอนต์
 
-### [Anakotmai](fonts/Anakotmai)
+### [Anakotmai](https://fonts.wayla.app/fonts/anakotmai/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/anakotmai/  
-เว็บไซต์: https://futureforwardparty.org/?page_id=1242  
-สัญญาอนุญาต: [Public Domain](https://futureforwardparty.org/?page_id=1242)
+สัญญาอนุญาต: [Public Domain](https://futureforwardparty.org/?page_id=1242)  
+เว็บไซต์: https://futureforwardparty.org/?page_id=1242
 
-### [Anuphan](fonts/Anuphan)
+### [Anuphan](https://fonts.wayla.app/fonts/anuphan/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/anuphan/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Anuphan/blob/master/OFL.txt)  
 เว็บไซต์: https://www.cadsondemak.com/medias/read/design-like-a-bilingual-ibm-plex-thai  
-ซอร์สโค้ด: https://github.com/cadsondemak/Anuphan  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Anuphan/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Anuphan
 
-### [Athiti](fonts/Athiti)
+### [Athiti](https://fonts.wayla.app/fonts/athiti/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/athiti/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/athiti/blob/master/OFL)  
 เว็บไซต์: https://cadsondemak.github.io/athiti/  
-ซอร์สโค้ด: https://github.com/cadsondemak/athiti  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/athiti/blob/master/OFL)
+ซอร์สโค้ด: https://github.com/cadsondemak/athiti
 
-### [Bai Jamjuree](fonts/BaiJamjuree)
+### [Bai Jamjuree](https://fonts.wayla.app/fonts/bai-jamjuree/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/bai-jamjuree/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Bai-Jamjuree/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Bai-Jamjuree/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Bai-Jamjuree  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Bai-Jamjuree/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Bai-Jamjuree
 
-### [Boon](fonts/Boon)
+### [Boon](https://fonts.wayla.app/fonts/boon/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/boon/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boon/blob/master/OFL.txt)  
 เว็บไซต์: https://fontuni.com/boon/  
-ซอร์สโค้ด: https://github.com/fontuni/boon  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boon/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/fontuni/boon
 
-### [BoonJot](fonts/BoonJot)
+### [BoonJot](https://fonts.wayla.app/fonts/boonjot/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/boonjot/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boonjot/blob/master/OFL.txt)  
 เว็บไซต์: https://fontuni.com/boonjot/  
-ซอร์สโค้ด: https://github.com/fontuni/boonjot  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boonjot/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/fontuni/boonjot
 
-### [BoonTook](fonts/BoonTook)
+### [BoonTook](https://fonts.wayla.app/fonts/boontook/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/boontook/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boontook/blob/master/OFL.txt)  
 เว็บไซต์: https://fontuni.com/boontook/  
-ซอร์สโค้ด: https://github.com/fontuni/boontook  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boontook/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/fontuni/boontook
 
-### [BoonTook Mon](fonts/BoonTookMon)
+### [BoonTook Mon](https://fonts.wayla.app/fonts/boontook-mon/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/boontook-mon/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boontook/blob/master/OFL.txt)  
 เว็บไซต์: https://fontuni.com/boontook/  
-ซอร์สโค้ด: https://github.com/fontuni/boontook  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/fontuni/boontook/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/fontuni/boontook
 
-### [Chakra Petch](fonts/ChakraPetch)
+### [Chakra Petch](https://fonts.wayla.app/fonts/chakra-petch/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/chakra-petch/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Chakra-Petch/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Chakra-Petch/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Chakra-Petch  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Chakra-Petch/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Chakra-Petch
 
-### [Charm](fonts/Charm)
+### [Charm](https://fonts.wayla.app/fonts/charm/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/charm/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Charm/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Charm/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Charm  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Charm/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Charm
 
-### [Charmonman](fonts/Charmonman)
+### [Charmonman](https://fonts.wayla.app/fonts/charmonman/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/charmonman/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Charmonman/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Charmonman/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Charmonman  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Charmonman/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Charmonman
 
-### [Chonburi](fonts/Chonburi)
+### [Chonburi](https://fonts.wayla.app/fonts/chonburi/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/chonburi/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/chonburi/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/chonburi/  
-ซอร์สโค้ด: https://github.com/cadsondemak/chonburi  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/chonburi/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/chonburi
 
-### [Chulabhorn Likit Display](fonts/ChulabhornLikitDisplay)
+### [Chulabhorn Likit Display](https://fonts.wayla.app/fonts/chulabhorn-likit-display/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/chulabhorn-likit-display/  
-เว็บไซต์: https://www.cra.ac.th/th/download_fonts  
-สัญญาอนุญาต: SIL Open Font License, version 1.1 (อ้างอิงจาก[คัดสรร ดีมาก](https://www.cadsondemak.com/medias/read/cra-point-of-view))
+สัญญาอนุญาต: SIL Open Font License, version 1.1 (อ้างอิงจาก[คัดสรร ดีมาก](https://www.cadsondemak.com/medias/read/cra-point-of-view))  
+เว็บไซต์: https://www.cra.ac.th/th/download_fonts
 
-### [Chulabhorn Likit Text](fonts/ChulabhornLikitText)
+### [Chulabhorn Likit Text](https://fonts.wayla.app/fonts/chulabhorn-likit-text/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/chulabhorn-likit-text/  
-เว็บไซต์: https://www.cra.ac.th/th/download_fonts  
-สัญญาอนุญาต: SIL Open Font License, version 1.1 (อ้างอิงจาก[คัดสรร ดีมาก](https://www.cadsondemak.com/medias/read/cra-point-of-view))
+สัญญาอนุญาต: SIL Open Font License, version 1.1 (อ้างอิงจาก[คัดสรร ดีมาก](https://www.cadsondemak.com/medias/read/cra-point-of-view))  
+เว็บไซต์: https://www.cra.ac.th/th/download_fonts
 
-### [Droid Sans Thai](fonts/DroidSansThai)
+### [Droid Sans Thai](https://fonts.wayla.app/fonts/droid-sans-thai/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/droid-sans-thai/  
 สัญญาอนุญาต: [Apache License, version 2.0](https://fonts.gstatic.com/ea/droidsansthai/v4/LICENSE.txt)
 
-### [Fahkwang](fonts/Fahkwang)
+### [Fahkwang](https://fonts.wayla.app/fonts/fahkwang/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/fahkwang/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Fah-Kwang/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Fah-Kwang/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Fah-Kwang  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Fah-Kwang/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Fah-Kwang
 
-### [Garuda](fonts/Garuda)
+### [Garuda](https://fonts.wayla.app/fonts/garuda/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/garuda/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Google Sans Thai](fonts/GoogleSansThai)
+### [Google Sans Thai](https://fonts.wayla.app/fonts/google-sans-thai/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/google-sans/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/googlefonts/googlesans/blob/main/OFL.txt)  
 เว็บไซต์: https://fonts.google.com/specimen/Google+Sans?preview.script=Thai  
-ซอร์สโค้ด: https://github.com/googlefonts/googlesans  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/googlefonts/googlesans/blob/main/OFL.txt)
+ซอร์สโค้ด: https://github.com/googlefonts/googlesans
 
-### [Google Sans Thai Loopless](fonts/GoogleSansThaiLoopless)
+### [Google Sans Thai Loopless](https://fonts.wayla.app/fonts/google-sans-thai-loopless/)
 
-ซอร์สโค้ด: https://github.com/googlefonts/googlesans-thai-loopless  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/google/fonts/blob/main/ofl/googlesansthailoopless/OFL.txt)
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/google/fonts/blob/main/ofl/googlesansthailoopless/OFL.txt)  
+ซอร์สโค้ด: https://github.com/googlefonts/googlesans-thai-loopless
 
-### [IBM Plex Sans Thai](fonts/IBMPlexSansThai)
+### [IBM Plex Sans Thai](https://fonts.wayla.app/fonts/ibm-plex-sans-thai/)
 
-ตัวอย่างและทดลองพิมพ์: https://thaiwebfonts.pages.dev/fonts/ibm-plex-sans-thai/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)  
 เว็บไซต์: https://www.ibm.com/plex/  
-ซอร์สโค้ด: https://github.com/IBM/plex  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)
+ซอร์สโค้ด: https://github.com/IBM/plex
 
-### [IBM Plex Sans Thai Looped](fonts/IBMPlexSansThaiLooped)
+### [IBM Plex Sans Thai Looped](https://fonts.wayla.app/fonts/ibm-plex-sans-thai-looped/)
 
-ตัวอย่างและทดลองพิมพ์: https://thaiwebfonts.pages.dev/fonts/ibm-plex-sans-thai-looped/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)  
 เว็บไซต์: https://www.ibm.com/plex/  
-ซอร์สโค้ด: https://github.com/IBM/plex  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)
+ซอร์สโค้ด: https://github.com/IBM/plex
 
-### [Itim](fonts/Itim)
+### [Itim](https://fonts.wayla.app/fonts/itim/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/itim/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/itim/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/itim/  
-ซอร์สโค้ด: https://github.com/cadsondemak/itim  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/itim/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/itim
 
-### [K2D](fonts/K2D)
+### [K2D](https://fonts.wayla.app/fonts/k2d/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/k2d/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/K2D/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/K2D/  
-ซอร์สโค้ด: https://github.com/cadsondemak/K2D  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/K2D/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/K2D
 
-### [Kanit](fonts/Kanit)
+### [Kanit](https://fonts.wayla.app/fonts/kanit/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/kanit/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/kanit/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/kanit/  
-ซอร์สโค้ด: https://github.com/cadsondemak/kanit  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/kanit/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/kanit
 
-### [Kinnari](fonts/Kinnari)
+### [Kinnari](https://fonts.wayla.app/fonts/kinnari/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/kinnari/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Kodchasan](fonts/Kodchasan)
+### [Kodchasan](https://fonts.wayla.app/fonts/kodchasan/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/kodchasan/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Kodchasan/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Kodchasan/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Kodchasan  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Kodchasan/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Kodchasan
 
-### [KoHo](fonts/KoHo)
+### [KoHo](https://fonts.wayla.app/fonts/koho/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/koho/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Koho/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Koho/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Koho  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Koho/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Koho
 
-### [Krub](fonts/Krub)
+### [Krub](https://fonts.wayla.app/fonts/krub/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/krub/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Krub/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Krub/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Krub  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Krub/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Krub
 
-### [LINE Seed Sans TH](fonts/LINESeedSansTH)
+### [LINE Seed Sans TH](https://fonts.wayla.app/fonts/line-seed-sans-th/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/line-seed-sans-th/  
-เว็บไซต์: https://seed.line.me/index_th.html  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](fonts/LINESeedSansTH/LICENSE.txt)
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](fonts/LINESeedSansTH/LICENSE.txt)  
+เว็บไซต์: https://seed.line.me/index_th.html
 
-### [Loma](fonts/Loma)
+### [Loma](https://fonts.wayla.app/fonts/loma/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/loma/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Maitree](fonts/Maitree)
+### [Maitree](https://fonts.wayla.app/fonts/maitree/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/maitree/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/maitree/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/maitree/  
-ซอร์สโค้ด: https://github.com/cadsondemak/maitree  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/maitree/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/maitree
 
-### [Mali](fonts/Mali)
+### [Mali](https://fonts.wayla.app/fonts/mali/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/mali/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Mali/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Mali/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Mali  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Mali/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Mali
 
-### [Mitr](fonts/Mitr)
+### [Mitr](https://fonts.wayla.app/fonts/mitr/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/mitr/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/mitr/blob/master/OFL)  
 เว็บไซต์: https://cadsondemak.github.io/mitr/  
-ซอร์สโค้ด: https://github.com/cadsondemak/mitr  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/mitr/blob/master/OFL)
+ซอร์สโค้ด: https://github.com/cadsondemak/mitr
 
-### [Niramit](fonts/Niramit)
+### [Niramit](https://fonts.wayla.app/fonts/niramit/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/niramit/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Niramit/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Niramit/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Niramit  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Niramit/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Niramit
 
-### [Norasi](fonts/Norasi)
+### [Norasi](https://fonts.wayla.app/fonts/norasi/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/norasi/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Noto Sans Thai](fonts/NotoSansThai)
+### [Noto Sans Thai](https://fonts.wayla.app/fonts/noto-sans-thai/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/noto-sans-thai/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)  
 เว็บไซต์: https://fonts.google.com/noto/specimen/Noto+Sans+Thai  
-ซอร์สโค้ด: https://github.com/notofonts/thai  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)
+ซอร์สโค้ด: https://github.com/notofonts/thai
 
-### [Noto Sans Thai Looped](fonts/NotoSansThaiLooped)
+### [Noto Sans Thai Looped](https://fonts.wayla.app/fonts/noto-sans-thai-looped/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/noto-sans-thai-looped/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)  
 เว็บไซต์: https://fonts.google.com/noto/specimen/Noto+Sans+Thai+Looped  
-ซอร์สโค้ด: https://github.com/notofonts/thai  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)
+ซอร์สโค้ด: https://github.com/notofonts/thai
 
-### [Noto Serif Thai](fonts/NotoSerifThai)
+### [Noto Serif Thai](https://fonts.wayla.app/fonts/noto-serif-thai/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/noto-serif-thai/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)  
 เว็บไซต์: https://fonts.google.com/noto/specimen/Noto+Serif+Thai  
-ซอร์สโค้ด: https://github.com/notofonts/thai  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/notofonts/thai/blob/main/OFL.txt)
+ซอร์สโค้ด: https://github.com/notofonts/thai
 
-### [Pattaya](fonts/Pattaya)
+### [Pattaya](https://fonts.wayla.app/fonts/pattaya/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/pattaya/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/pattaya/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/pattaya/  
-ซอร์สโค้ด: https://github.com/cadsondemak/pattaya  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/pattaya/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/pattaya
 
-### [Pridi](fonts/Pridi)
+### [Pridi](https://fonts.wayla.app/fonts/pridi/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/pridi/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/pridi/blob/master/OFL)  
 เว็บไซต์: https://cadsondemak.github.io/pridi/  
-ซอร์สโค้ด: https://github.com/cadsondemak/pridi  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/pridi/blob/master/OFL)
+ซอร์สโค้ด: https://github.com/cadsondemak/pridi
 
-### [Prompt](fonts/Prompt)
+### [Prompt](https://fonts.wayla.app/fonts/prompt/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/prompt/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/prompt/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/prompt/  
-ซอร์สโค้ด: https://github.com/cadsondemak/prompt  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/prompt/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/prompt
 
-### [Purisa](fonts/Purisa)
+### [Purisa](https://fonts.wayla.app/fonts/purisa/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/purisa/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Sarabun](fonts/Sarabun)
+### [Sarabun](https://fonts.wayla.app/fonts/sarabun/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/sarabun/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Sarabun/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Sarabun/  
-ซอร์สโค้ด: https://github.com/cadsondemak/sarabun  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Sarabun/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/sarabun
 
-### [Sawasdee](fonts/Sawasdee)
+### [Sawasdee](https://fonts.wayla.app/fonts/sawasdee/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/sawasdee/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Sriracha](fonts/Sriracha)
+### [Sriracha](https://fonts.wayla.app/fonts/sriracha/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/sriracha/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/sriracha/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/sriracha/  
-ซอร์สโค้ด: https://github.com/cadsondemak/sriracha  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/sriracha/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/sriracha
 
-### [Srisakdi](fonts/Srisakdi)
+### [Srisakdi](https://fonts.wayla.app/fonts/srisakdi/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/srisakdi/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Srisakdi/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Srisakdi/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Srisakdi  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Srisakdi/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Srisakdi
 
-### [Taviraj](fonts/Taviraj)
+### [Taviraj](https://fonts.wayla.app/fonts/taviraj/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/taviraj/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/taviraj/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/taviraj/  
-ซอร์สโค้ด: https://github.com/cadsondemak/taviraj  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/taviraj/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/taviraj
 
-### [Thasadith](fonts/Thasadith)
+### [Thasadith](https://fonts.wayla.app/fonts/thasadith/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/thasadith/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Thasadith/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/Thasadith/  
-ซอร์สโค้ด: https://github.com/cadsondemak/Thasadith  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Thasadith/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/Thasadith
 
-### [Tlwg Typewriter](fonts/TlwgTypewriter)
+### [Tlwg Typewriter](https://fonts.wayla.app/fonts/tlwg-typewriter/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/tlwg-typewriter/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Tlwg Typist](fonts/TlwgTypist)
+### [Tlwg Typist](https://fonts.wayla.app/fonts/tlwg-typist/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/tlwg-typist/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
 
-### [Trirong](fonts/Trirong)
+### [Trirong](https://fonts.wayla.app/fonts/trirong/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/trirong/  
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/trirong/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/trirong/  
-ซอร์สโค้ด: https://github.com/cadsondemak/trirong  
-สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/trirong/blob/master/OFL.txt)
+ซอร์สโค้ด: https://github.com/cadsondemak/trirong
 
-### [Umpush](fonts/Umpush)
+### [Umpush](https://fonts.wayla.app/fonts/umpush/)
 
-ไทยเฟซ: https://thaifaces.com/specimen/umpush/  
+สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)  
 เว็บไซต์: https://linux.thai.net/projects/fonts-tlwg  
-ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg  
-สัญญาอนุญาต: [GNU General Public License, version 2](https://github.com/tlwg/fonts-tlwg/blob/master/COPYING)
+ซอร์สโค้ด: https://github.com/tlwg/fonts-tlwg
