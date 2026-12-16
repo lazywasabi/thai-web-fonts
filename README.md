@@ -129,6 +129,11 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 
 สัญญาอนุญาต: [Apache License, version 2.0](https://fonts.gstatic.com/ea/droidsansthai/v4/LICENSE.txt)
 
+### [Ekkamai Vibe](https://fonts.wayla.app/fonts/ekkamai-vibe/)
+
+สัญญาอนุญาต: [SIL Open Font License, version 1.1](fonts/EkkamaiVibe/LICENSE.txt)  
+เว็บไซต์: https://www.worachet.com/resources/ekkamai-vibe
+
 ### [Fahkwang](https://fonts.wayla.app/fonts/fahkwang/)
 
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/Fah-Kwang/blob/master/OFL.txt)  
@@ -164,6 +169,31 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 เว็บไซต์: https://www.ibm.com/plex/  
 ซอร์สโค้ด: https://github.com/IBM/plex
 
+### [iannnnn-BAT](https://fonts.wayla.app/fonts/iannnnn-bat/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-bat/
+
+### [iannnnn-DOG](https://fonts.wayla.app/fonts/iannnnn-dog/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-dog/
+
+### [iannnnn-HEN](https://fonts.wayla.app/fonts/iannnnn-hen/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-hen/
+
+### [iannnnn-MONKEY](https://fonts.wayla.app/fonts/iannnnn-monkey/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-monkey/
+
+### [iannnnn-OWL](https://fonts.wayla.app/fonts/iannnnn-owl/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-owl/
+
 ### [Itim](https://fonts.wayla.app/fonts/itim/)
 
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/itim/blob/master/OFL.txt)  
@@ -181,6 +211,11 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/kanit/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/kanit/  
 ซอร์สโค้ด: https://github.com/cadsondemak/kanit
+
+### [Kasalongkham](https://fonts.wayla.app/fonts/kasalongkham/)
+
+สัญญาอนุญาต: [สัญญาอนุญาต](https://crru.ac.th/crrulogo/)  
+เว็บไซต์: https://crru.ac.th/crrulogo/
 
 ### [Kinnari](https://fonts.wayla.app/fonts/kinnari/)
 
