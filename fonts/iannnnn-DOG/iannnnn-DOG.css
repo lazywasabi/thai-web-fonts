@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'iannnnn-DOG';
+  src: url('iannnnn-DOG-Light.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-DOG';
+  src: url('iannnnn-DOG-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-DOG';
+  src: url('iannnnn-DOG-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

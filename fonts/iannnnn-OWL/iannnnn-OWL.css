@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'iannnnn-OWL';
+  src: url('iannnnn-OWL-Thin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-OWL';
+  src: url('iannnnn-OWL-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-OWL';
+  src: url('iannnnn-OWL-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

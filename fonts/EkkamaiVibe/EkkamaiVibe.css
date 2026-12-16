@@ -1,0 +1,39 @@
+@font-face {
+  font-family: 'Ekkamai Vibe';
+  src: url('EkkamaiVibe-Thin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ekkamai Vibe';
+  src: url('EkkamaiVibe-Light.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ekkamai Vibe';
+  src: url('EkkamaiVibe-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ekkamai Vibe';
+  src: url('EkkamaiVibe-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Ekkamai Vibe';
+  src: url('EkkamaiVibe-Heavy.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 850;
+  font-display: swap;
+}
