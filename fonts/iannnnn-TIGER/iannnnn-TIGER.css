@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'iannnnn-TIGER';
+  src: url('iannnnn-TIGER-Thin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-TIGER';
+  src: url('iannnnn-TIGER-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-TIGER';
+  src: url('iannnnn-TIGER-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-TIGER';
+  src: url('iannnnn-TIGER-Black.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}

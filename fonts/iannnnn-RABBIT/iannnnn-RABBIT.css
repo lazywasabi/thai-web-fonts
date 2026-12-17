@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'iannnnn-RABBIT';
+  src: url('iannnnn-RABBIT-Thin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-RABBIT';
+  src: url('iannnnn-RABBIT-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-RABBIT';
+  src: url('iannnnn-RABBIT-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'iannnnn-RABBIT';
+  src: url('iannnnn-RABBIT-ExtraBold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}

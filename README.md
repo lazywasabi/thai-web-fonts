@@ -174,10 +174,25 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
 เว็บไซต์: https://www.f0nt.com/release/iannnnn-bat/
 
+### [iannnnn-COW](https://fonts.wayla.app/fonts/iannnnn-cow/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-cow/
+
 ### [iannnnn-DOG](https://fonts.wayla.app/fonts/iannnnn-dog/)
 
 สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
 เว็บไซต์: https://www.f0nt.com/release/iannnnn-dog/
+
+### [iannnnn-DUCK](https://fonts.wayla.app/fonts/iannnnn-duck/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-duck/
+
+### [iannnnn-GOOSE](https://fonts.wayla.app/fonts/iannnnn-goose/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-goose/
 
 ### [iannnnn-HEN](https://fonts.wayla.app/fonts/iannnnn-hen/)
 
@@ -193,6 +208,16 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 
 สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
 เว็บไซต์: https://www.f0nt.com/release/iannnnn-owl/
+
+### [iannnnn-RABBIT](https://fonts.wayla.app/fonts/iannnnn-rabbit/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-rabbit/
+
+### [iannnnn-TIGER](https://fonts.wayla.app/fonts/iannnnn-tiger/)
+
+สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
+เว็บไซต์: https://www.f0nt.com/release/iannnnn-tiger/
 
 ### [Itim](https://fonts.wayla.app/fonts/itim/)
 
@@ -211,11 +236,6 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/kanit/blob/master/OFL.txt)  
 เว็บไซต์: https://cadsondemak.github.io/kanit/  
 ซอร์สโค้ด: https://github.com/cadsondemak/kanit
-
-### [Kasalongkham](https://fonts.wayla.app/fonts/kasalongkham/)
-
-สัญญาอนุญาต: [สัญญาอนุญาต](https://crru.ac.th/crrulogo/)  
-เว็บไซต์: https://crru.ac.th/crrulogo/
 
 ### [Kinnari](https://fonts.wayla.app/fonts/kinnari/)
 
