@@ -219,6 +219,16 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 สัญญาอนุญาต: [สัญญาอนุญาตฟอนต์.คอม](https://www.f0nt.com/about/license/)  
 เว็บไซต์: https://www.f0nt.com/release/iannnnn-tiger/
 
+### [Inter Thai Looped](https://fonts.wayla.app/fonts/inter-thai-looped/)
+
+สัญญาอนุญาต: [SIL Open Font License, Version 1.1](https://github.com/grab/inter-font-extensions/blob/main/OFL.txt)  
+ซอร์สโค้ด: https://github.com/grab/inter-font-extensions
+
+### [Inter Thai Loopless](https://fonts.wayla.app/fonts/inter-thai-loopless/)
+
+สัญญาอนุญาต: [SIL Open Font License, Version 1.1](https://github.com/grab/inter-font-extensions/blob/main/OFL.txt)  
+ซอร์สโค้ด: https://github.com/grab/inter-font-extensions
+
 ### [Itim](https://fonts.wayla.app/fonts/itim/)
 
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/itim/blob/master/OFL.txt)  

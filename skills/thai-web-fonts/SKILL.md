@@ -64,7 +64,7 @@ body {
 
 Thai Web Fonts uses SemVer tags on `lazywasabi/thai-web-fonts`:
 - `@7` (major, recommended default) — receives compatible updates and new fonts without breaking URLs
-- `@7.9` (minor) / `@7.9.0` (exact patch, see `version` in `fonts.json`) — stricter pinning
+- `@7.10` (minor) / `@7.10.0` (exact patch, see `version` in `fonts.json`) — stricter pinning
 - `@latest` — always latest, shorter cache
 
 See `https://fonts.wayla.app/docs/versioning.md` for details.
