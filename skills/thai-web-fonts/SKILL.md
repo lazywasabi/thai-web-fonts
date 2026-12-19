@@ -19,6 +19,7 @@ Each entry in `fonts[]` provides:
 - `slug`, `title`, `titleThai`, `namespace`
 - `type`: `sans-serif` | `serif` | `monospace` | `cursive`
 - `loop`: `looped` (มีหัว, high legibility for body text) | `loopless` (ไม่มีหัว, modern/UI headings)
+- `category`: `("body" | "heading" | "display" | "handwriting")[]` (intended use cases; a font may belong to multiple categories)
 - `weights` & `defaultWeight`
 - `variable`: `{ weight?: { min, max }, width?: { min, max }, only?: boolean } | null`
 - `external`: `boolean`
@@ -29,8 +30,9 @@ Each entry in `fonts[]` provides:
 
 ## 2. Choose the Right Font
 
-- **Body text / high readability**: prefer `loop: "looped"` (e.g. `NotoSansThaiLooped`, `Sarabun`, `IBMPlexSansThaiLooped`, `BaiJamjuree`).
-- **Modern UI / headings**: prefer `loop: "loopless"` (e.g. `NotoSansThai`, `IBMPlexSansThai`, `Anuphan`, `Prompt`, `Kanit`, `GoogleSansThai`).
+- **Body text / high readability**: filter by `category` containing `"body"` and prefer `loop: "looped"`.
+- **Modern UI / headings**: filter by `category` containing `"heading"` and prefer `loop: "loopless"`.
+- **Display / handwriting**: filter by `category` containing `"display"` or `"handwriting"` for hero titles, posters, or casual accents.
 - **Performance**: prefer fonts with `variable !== null` when multiple weights are needed, so the browser loads a single variable `.woff2` file.
 
 ## 3. Generate CSS / HTML Integration
