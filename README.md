@@ -336,6 +336,12 @@ https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/ชื่อฟอ
 เว็บไซต์: https://cadsondemak.github.io/pattaya/  
 ซอร์สโค้ด: https://github.com/cadsondemak/pattaya
 
+### [Plaimanas07](https://fonts.wayla.app/fonts/plaimanas07/)
+
+สัญญาอนุญาต: [SIL Open Font License, Version 1.1](https://github.com/cadsondemak/Plaimanas07/blob/main/OFL.txt)  
+เว็บไซต์: https://cadsondemak.github.io/Plaimanas07/  
+ซอร์สโค้ด: https://github.com/cadsondemak/Plaimanas07
+
 ### [Pridi](https://fonts.wayla.app/fonts/pridi/)
 
 สัญญาอนุญาต: [SIL Open Font License, version 1.1](https://github.com/cadsondemak/pridi/blob/master/OFL)  
